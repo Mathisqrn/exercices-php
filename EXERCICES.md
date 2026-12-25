@@ -811,3 +811,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : c'est souvent un champ `id` en auto-incrémentation.
 
 </details>
+
+## 21 - Requêtes préparées (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/21-requetes-preparees/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change la recherche, puis utilise un paramètre nommé.
+3. ÉTAPE 3 : complète les trois fonctions avec `prepare` et `execute`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Contre quoi protège une requête préparée ?
+   - a) la perte de données
+   - b) l'injection SQL
+   - c) la faille XSS
+2. Quelle méthode envoie les valeurs ?
+   - a) prepare
+   - b) fetch
+   - c) execute
+3. Combien de valeurs donner pour une requête avec deux `?` ?
+   - a) deux, dans le même ordre
+   - b) une seule
+   - c) autant que de colonnes
+4. Une requête préparée remplace-t-elle `htmlspecialchars` ?
+   - a) oui
+   - b) non, ce sont deux protections différentes
+   - c) seulement avec MySQL
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : la valeur reste une donnée, elle ne peut pas changer la requête.
+2. **c** : `prepare` reçoit la requête avec des `?`, `execute` reçoit les valeurs.
+3. **a** : chaque `?` correspond à une valeur du tableau.
+4. **b** : l'une protège la base, l'autre protège l'affichage.
+
+</details>
