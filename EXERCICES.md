@@ -683,3 +683,48 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : les clés et les textes sont toujours entre guillemets doubles.
 
 </details>
+
+## 18 - Sessions et espace membre (25 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/18-sessions/` et recharge plusieurs fois : le compteur de l'ÉTAPE 1 augmente.
+2. ÉTAPE 2 : ajoute dans la session l'heure de la première visite, sans la changer aux visites suivantes. Ouvre ensuite une fenêtre privée et compare.
+3. ÉTAPE 3 : complète `connexion.php`, `espace.php` et `deconnexion.php`.
+
+**Critère de réussite** : les cinq actions donnent le bon résultat, dans l'ordre.
+
+1. Ouvrir `espace.php` sans être connecté renvoie vers `connexion.php`.
+2. Envoyer un pseudo vide reste sur `connexion.php`.
+3. Envoyer le pseudo « Tom » affiche `Bonjour Tom` dans `espace.php`.
+4. Recharger `espace.php` affiche encore `Bonjour Tom`.
+5. Se déconnecter, puis rouvrir `espace.php`, renvoie vers `connexion.php`.
+
+**Questions de cours**
+
+1. Où sont stockées les données d'une session ?
+   - a) sur le serveur
+   - b) dans l'URL
+   - c) dans le navigateur
+2. Où placer `session_start()` ?
+   - a) en bas de la page
+   - b) avant tout affichage
+   - c) dans le formulaire
+3. Faut-il appeler `session_start()` sur chaque page qui utilise la session ?
+   - a) non
+   - b) seulement sur l'accueil
+   - c) oui
+4. Que faire après `header('Location: ...')` ?
+   - a) appeler exit
+   - b) afficher un message
+   - c) rien
+
+<details>
+<summary>Réponses</summary>
+
+1. **a** : le navigateur garde seulement l'identifiant de session, dans un cookie.
+2. **b** : la fonction envoie un cookie, donc rien ne doit être affiché avant.
+3. **c** : sans cet appel, `$_SESSION` n'est pas disponible.
+4. **a** : sans `exit`, le reste de la page continue de s'exécuter.
+
+</details>
