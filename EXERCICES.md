@@ -481,3 +481,49 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : tout ce qui vient de l'URL est du texte. Il faut convertir.
 
 </details>
+
+## 13 - Formulaire avec POST (25 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/13-formulaire-post/`, envoie le formulaire de l'ÉTAPE 1 et lis le code.
+2. ÉTAPE 2 : ajoute un champ « ville » au formulaire et affiche-le. Passe ensuite `method` à `get` et regarde l'URL.
+3. ÉTAPE 3 : dans `inscription.php`, complète le traitement et ajoute le champ e-mail.
+
+**Critère de réussite** : `inscription.php` affiche le bon message dans chaque cas.
+
+| Pseudo | E-mail | Message |
+| ------ | ------ | ------- |
+| Tom | tom@exemple.fr | `Bienvenue Tom` |
+| vide | tom@exemple.fr | `Le pseudo est obligatoire` |
+| Tom | bonjour | `L'adresse e-mail est invalide` |
+| vide | bonjour | les deux messages d'erreur |
+
+**Questions de cours**
+
+1. Où apparaissent les données envoyées en POST ?
+   - a) dans l'URL
+   - b) dans le corps de la requête
+   - c) dans un cookie
+2. Quel attribut HTML devient la clé dans `$_POST` ?
+   - a) id
+   - b) class
+   - c) name
+3. À quoi sert l'attribut `action` ?
+   - a) à choisir la page qui reçoit les données
+   - b) à choisir GET ou POST
+   - c) à valider les champs
+4. L'attribut HTML `required` suffit-il ?
+   - a) oui
+   - b) non, il faut aussi vérifier en PHP
+   - c) seulement en POST
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : elles ne se voient pas dans l'URL, mais elles ne sont pas secrètes pour autant.
+2. **c** : sans `name`, le champ n'est pas envoyé.
+3. **a** : `method` choisit GET ou POST.
+4. **b** : le visiteur peut retirer `required` ou envoyer sa propre requête.
+
+</details>
