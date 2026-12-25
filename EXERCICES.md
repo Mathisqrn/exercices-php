@@ -7,3 +7,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 **Comment lire `attendu`.** Dans la zone « À toi », chaque résultat est suivi d'un commentaire `// attendu : ...`. Avec `var_dump`, PHP affiche aussi le type : `int(3)`, `bool(true)`, `string(5) "Tours"`. Le nombre d'un `string` compte les octets : une lettre accentuée en prend deux.
 
 <!-- Les sections d'exercices sont ajoutées ci-dessous -->
+
+## 01 - Afficher et utiliser des variables (10 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/01-echo-variables/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change les valeurs, ajoute une variable, provoque une erreur de syntaxe.
+3. ÉTAPE 3 : affiche les trois phrases avec les variables données.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Où le code PHP est-il exécuté ?
+   - a) dans le navigateur
+   - b) sur le serveur
+   - c) dans la base de données
+2. Par quoi commence le nom d'une variable ?
+   - a) $
+   - b) #
+   - c) @
+3. Quel signe assemble deux textes ?
+   - a) +
+   - b) &
+   - c) .
+4. Qu'affiche `echo '$ville';` si `$ville` vaut `Tours` ?
+   - a) Tours
+   - b) $ville
+   - c) une erreur
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : le serveur exécute le PHP et n'envoie que le résultat, en général du HTML.
+2. **a** : toutes les variables PHP commencent par `$`.
+3. **c** : le point sert à concaténer. Le `+` sert à additionner des nombres.
+4. **b** : les guillemets simples affichent le texte tel quel. Il faut des guillemets doubles pour remplacer la variable.
+
+</details>
