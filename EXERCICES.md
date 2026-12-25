@@ -280,3 +280,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : `foreach` marche avec des numéros comme avec des étiquettes.
 
 </details>
+
+## 08 - Chercher dans un tableau (10 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/08-chercher-tableau/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : cherche des clés et des valeurs absentes.
+3. ÉTAPE 3 : choisis la bonne fonction pour chaque question.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que cherche `in_array` ?
+   - a) une clé
+   - b) une valeur
+   - c) un type
+2. Que renvoie `array_search` si elle ne trouve rien ?
+   - a) 0
+   - b) null
+   - c) false
+3. Quel est le premier argument de `array_key_exists` ?
+   - a) la clé
+   - b) le tableau
+   - c) la valeur
+4. Que renvoie `isset` sur une case qui vaut `null` ?
+   - a) true
+   - b) false
+   - c) null
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `in_array(valeur, tableau)` répond par vrai ou faux.
+2. **c** : compare avec `=== false`, car la clé trouvée peut valoir 0.
+3. **a** : la clé d'abord, le tableau ensuite.
+4. **b** : `isset` demande que la case existe et qu'elle ne soit pas `null`.
+
+</details>
