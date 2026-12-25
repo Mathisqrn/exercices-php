@@ -241,3 +241,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : avec 4 cases, les indices vont de 0 à 3.
 
 </details>
+
+## 07 - Tableaux associatifs et foreach (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/07-tableaux-associatifs/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : ajoute des clés et des éléments, puis filtre l'affichage.
+3. ÉTAPE 3 : parcours `$produits` avec `foreach` pour les trois affichages.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Comment lire la clé `nom` de `$p` ?
+   - a) $p->nom
+   - b) $p['nom']
+   - c) $p.nom
+2. Que contient `$v` dans `foreach ($t as $c => $v)` ?
+   - a) la clé
+   - b) le tableau entier
+   - c) la valeur
+3. Quel signe relie une clé à sa valeur ?
+   - a) =>
+   - b) ->
+   - c) =
+4. Quelle boucle convient aux deux types de tableaux ?
+   - a) for
+   - b) foreach
+   - c) aucune
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : on met la clé entre crochets et entre guillemets.
+2. **c** : `$c` contient la clé et `$v` la valeur.
+3. **a** : `'nom' => 'Léa'`. La flèche `->` sert aux objets.
+4. **b** : `foreach` marche avec des numéros comme avec des étiquettes.
+
+</details>
