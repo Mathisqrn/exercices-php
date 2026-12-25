@@ -319,3 +319,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : `isset` demande que la case existe et qu'elle ne soit pas `null`.
 
 </details>
+
+## 09 - Fonctions, paramètres et return (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/09-fonctions/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change les arguments et la valeur par défaut, puis compare `return` et `echo`.
+3. ÉTAPE 3 : complète `prixTtc`, `estMajeur` et `initiales`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que fait `return` ?
+   - a) affiche une valeur
+   - b) renvoie une valeur et arrête la fonction
+   - c) relance la fonction
+2. Que se passe-t-il si une fonction n'est jamais appelée ?
+   - a) son code ne s'exécute pas
+   - b) elle s'exécute une fois
+   - c) PHP affiche une erreur
+3. Que vaut une fonction sans `return` ?
+   - a) 0
+   - b) false
+   - c) null
+4. À quoi sert `$taux = 20` dans les paramètres ?
+   - a) à forcer la valeur 20
+   - b) à donner une valeur par défaut
+   - c) à créer une variable globale
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : les instructions placées après `return` ne sont pas exécutées.
+2. **a** : déclarer une fonction ne l'exécute pas.
+3. **c** : PHP renvoie `null` par défaut.
+4. **b** : l'argument devient facultatif.
+
+</details>
