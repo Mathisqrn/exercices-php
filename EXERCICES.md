@@ -644,3 +644,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : pratique pour un petit fichier lu en une fois.
 
 </details>
+
+## 17 - Lire et écrire du JSON (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/17-json/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : compare un tableau et un objet, puis encode une liste.
+3. ÉTAPE 3 : complète les trois fonctions, puis ouvre `copie.json` pour vérifier son contenu.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que fait `json_encode` ?
+   - a) lit un fichier
+   - b) transforme une variable PHP en texte JSON
+   - c) transforme du JSON en variable PHP
+2. À quoi sert `true` dans `json_decode($json, true)` ?
+   - a) à obtenir un tableau associatif
+   - b) à vérifier le JSON
+   - c) à trier les clés
+3. Que renvoie `json_decode` sur un JSON invalide ?
+   - a) false
+   - b) un tableau vide
+   - c) null
+4. Quels guillemets utilise le JSON ?
+   - a) simples
+   - b) doubles
+   - c) les deux
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `json_decode` fait l'inverse.
+2. **a** : sans `true`, on obtient un objet.
+3. **c** : on peut lire le détail avec `json_last_error_msg()`.
+4. **b** : les clés et les textes sont toujours entre guillemets doubles.
+
+</details>
