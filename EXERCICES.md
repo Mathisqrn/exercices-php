@@ -397,3 +397,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : PHP affiche un avertissement `Undefined variable`.
 
 </details>
+
+## 11 - Inclure des morceaux de page (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/11-inclusion/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : modifie le menu, puis compare `include` et `require` avec un fichier absent.
+3. ÉTAPE 3 : complète la fonction dans le fichier inclus, puis crée ton propre fichier à inclure.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quel est l'intérêt d'inclure un menu ?
+   - a) la page est plus belle
+   - b) on le modifie à un seul endroit
+   - c) il est caché
+2. Que se passe-t-il si `require` ne trouve pas le fichier ?
+   - a) le script s'arrête
+   - b) rien
+   - c) PHP crée le fichier
+3. Que fait `require_once` ?
+   - a) inclut le fichier au plus une fois
+   - b) inclut une seule ligne
+   - c) supprime le fichier
+4. Un fichier inclus peut-il utiliser les variables déjà déclarées dans la page ?
+   - a) non
+   - b) oui
+   - c) seulement avec static
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : toutes les pages qui l'incluent sont mises à jour.
+2. **a** : `require` provoque une erreur fatale, `include` un avertissement.
+3. **a** : utile pour les fichiers de fonctions, qu'on ne peut pas déclarer deux fois.
+4. **b** : son code s'exécute comme s'il était écrit à cet endroit.
+
+</details>
