@@ -436,3 +436,48 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : son code s'exécute comme s'il était écrit à cet endroit.
 
 </details>
+
+## 12 - Transmettre par l'URL avec GET (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/12-url-get/`, clique sur les liens et regarde l'URL et le résultat de l'ÉTAPE 1.
+2. ÉTAPE 2 : dans `index.php`, ajoute un lien qui envoie un autre prénom et un autre âge.
+3. ÉTAPE 3 : complète `reservation.php` pour gérer les trois cas ci-dessous.
+
+**Critère de réussite** : chaque URL affiche les deux lignes prévues.
+
+| URL | Destination | Billets |
+| --- | ----------- | ------- |
+| `reservation.php?ville=Tours&nb=2` | `Destination : Tours` | `Billets : 2` |
+| `reservation.php` | `Destination : inconnue` | `Billets : 1` |
+| `reservation.php?ville=Lyon&nb=abc` | `Destination : Lyon` | `Billets : 1` |
+
+**Questions de cours**
+
+1. Dans quel tableau PHP lit-on les paramètres de l'URL ?
+   - a) $_POST
+   - b) $_GET
+   - c) $_URL
+2. Quel signe sépare la page des paramètres ?
+   - a) &
+   - b) =
+   - c) ?
+3. Pourquoi vérifier un paramètre reçu par l'URL ?
+   - a) le visiteur peut le modifier
+   - b) l'URL est chiffrée
+   - c) PHP l'exige
+4. Quel est le type de `$_GET['nb']` pour `?nb=2` ?
+   - a) int
+   - b) string
+   - c) bool
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `$_GET` est un tableau associatif, créé par PHP.
+2. **c** : `?` commence la liste, `&` sépare les paramètres.
+3. **a** : il suffit de changer l'adresse dans le navigateur.
+4. **b** : tout ce qui vient de l'URL est du texte. Il faut convertir.
+
+</details>
