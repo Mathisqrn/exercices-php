@@ -889,3 +889,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : la première valeur va dans le premier champ, et ainsi de suite.
 
 </details>
+
+## 23 - Fonctions SQL (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/23-fonctions-sql/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : teste `MIN`, `LOWER` et `SUM`.
+3. ÉTAPE 3 : complète les trois fonctions en laissant SQL faire les calculs.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que calcule `AVG` ?
+   - a) la somme
+   - b) la moyenne
+   - c) le maximum
+2. Combien de lignes renvoie `SELECT COUNT(*) FROM albums` ?
+   - a) une seule
+   - b) une par album
+   - c) aucune
+3. `UPPER(titre)` modifie-t-il la table ?
+   - a) oui
+   - b) seulement avec MySQL
+   - c) non
+4. À quoi sert `AS nb` ?
+   - a) à filtrer
+   - b) à donner un nom à la colonne du résultat
+   - c) à trier
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `AVG` vient de « average », moyenne.
+2. **a** : une fonction d'agrégat résume la table en une valeur.
+3. **c** : la conversion concerne seulement le résultat de la requête.
+4. **b** : on peut ensuite lire `$ligne['nb']`.
+
+</details>
