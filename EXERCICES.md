@@ -527,3 +527,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : le visiteur peut retirer `required` ou envoyer sa propre requête.
 
 </details>
+
+## 14 - Protéger les données reçues (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/14-securiser/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : compare l'affichage et le code source, puis teste d'autres saisies.
+3. ÉTAPE 3 : complète `proteger`, `lireAge` et `choisirTri`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Qu'est-ce qu'une faille XSS ?
+   - a) une panne du serveur
+   - b) l'exécution de code injecté dans une page
+   - c) un mot de passe faible
+2. Que fait `htmlspecialchars` ?
+   - a) remplace les caractères spéciaux du HTML
+   - b) supprime le texte
+   - c) chiffre le texte
+3. Quand faut-il protéger l'affichage ?
+   - a) jamais en POST
+   - b) seulement avec GET
+   - c) dès qu'une donnée vient de l'extérieur
+4. Que renvoie `filter_var('abc', FILTER_VALIDATE_INT)` ?
+   - a) 0
+   - b) false
+   - c) une erreur
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : un visiteur envoie une balise, par exemple `script`, et les autres navigateurs l'exécutent.
+2. **a** : `<` devient `&lt;`, donc le navigateur l'affiche au lieu de l'interpréter.
+3. **c** : formulaire, URL, cookie et base de données peuvent contenir du code.
+4. **b** : compare avec `=== false`, car 0 est un entier valide.
+
+</details>
