@@ -163,3 +163,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : il évite d'écrire plusieurs fois la même variable dans des `elseif`.
 
 </details>
+
+## 05 - Boucles for et while (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/05-boucles/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : change le pas, la valeur de départ et observe `do...while`.
+3. ÉTAPE 3 : écris une boucle `for`, une boucle `while` et un calcul de somme.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quelle boucle s'exécute au moins une fois ?
+   - a) for
+   - b) do...while
+   - c) while
+2. Que se passe-t-il si la condition d'un `while` reste toujours vraie ?
+   - a) la boucle est infinie
+   - b) PHP corrige seul
+   - c) la boucle est ignorée
+3. Que fait `$i++` ?
+   - a) double $i
+   - b) remet $i à 0
+   - c) ajoute 1 à $i
+4. Combien de tours fait `for ($i = 0; $i < 4; $i++)` ?
+   - a) 3
+   - b) 4
+   - c) 5
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : la condition est testée à la fin du tour.
+2. **a** : il faut modifier la variable testée dans la boucle.
+3. **c** : c'est une incrémentation.
+4. **b** : `$i` prend les valeurs 0, 1, 2 et 3.
+
+</details>
