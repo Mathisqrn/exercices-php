@@ -850,3 +850,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : l'une protège la base, l'autre protège l'affichage.
 
 </details>
+
+## 22 - Ajouter, modifier, supprimer (25 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/22-bdd-ecrire/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : ajoute un album, relis un prix, puis observe un `UPDATE` sans `WHERE`.
+3. ÉTAPE 3 : complète les trois fonctions avec des requêtes préparées.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que fait `DELETE FROM albums` sans `WHERE` ?
+   - a) rien
+   - b) supprime toutes les lignes
+   - c) supprime la première ligne
+2. Faut-il donner l'id dans un `INSERT` avec auto-incrémentation ?
+   - a) non
+   - b) oui
+   - c) seulement la première fois
+3. Que renvoie `rowCount()` après un `UPDATE` ?
+   - a) le nombre de colonnes
+   - b) le nombre total de lignes
+   - c) le nombre de lignes touchées
+4. Dans quel ordre écrire les valeurs d'un `INSERT` ?
+   - a) par ordre alphabétique
+   - b) dans l'ordre des champs indiqués
+   - c) dans n'importe quel ordre
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : même danger avec `UPDATE` : sans `WHERE`, toutes les lignes changent.
+2. **a** : la base choisit le numéro suivant.
+3. **c** : 0 signifie qu'aucune ligne n'a été modifiée.
+4. **b** : la première valeur va dans le premier champ, et ainsi de suite.
+
+</details>
