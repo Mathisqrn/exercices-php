@@ -605,3 +605,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : elles peuvent dévoiler des chemins et des failles. En développement, on les affiche.
 
 </details>
+
+## 16 - Lire et écrire dans un fichier (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/16-fichiers/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : modifie `villes.txt`, puis remets ses trois lignes de départ.
+3. ÉTAPE 3 : complète `ajouterLigne`, `compterLignes` et `premiereLigne`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que fait le mode `'a'` de `fopen` ?
+   - a) efface le fichier
+   - b) écrit à la fin
+   - c) lit seulement
+2. Que fait le mode `'w'` sur un fichier existant ?
+   - a) vide son contenu
+   - b) ajoute à la fin
+   - c) provoque une erreur
+3. Que renvoie `fgets` à la fin du fichier ?
+   - a) une chaîne vide
+   - b) 0
+   - c) false
+4. Que renvoie `file_get_contents` ?
+   - a) un tableau de lignes
+   - b) tout le fichier dans une chaîne
+   - c) la taille du fichier
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `a` vient de « append », ajouter. Le fichier est créé s'il n'existe pas.
+2. **a** : attention, le contenu est perdu dès l'ouverture.
+3. **c** : c'est ce qui arrête la boucle `while`.
+4. **b** : pratique pour un petit fichier lu en une fois.
+
+</details>
