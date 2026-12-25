@@ -124,3 +124,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **c** : un seul `=` affecte une valeur. Pour comparer, il faut `==` ou `===`.
 
 </details>
+
+## 04 - Switch et condition ternaire (10 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/04-switch-ternaire/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : teste chaque cas, puis retire un `break`.
+3. ÉTAPE 3 : écris un `switch` et une condition ternaire.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. À quoi sert `break` dans un `switch` ?
+   - a) à sortir du switch
+   - b) à recommencer
+   - c) à afficher une erreur
+2. Quand le bloc `default` est-il exécuté ?
+   - a) toujours
+   - b) jamais
+   - c) quand aucun cas ne correspond
+3. Que vaut `(5 > 3) ? 'oui' : 'non'` ?
+   - a) oui
+   - b) non
+   - c) true
+4. Quand le `switch` est-il pratique ?
+   - a) pour répéter du code
+   - b) pour comparer une variable à plusieurs valeurs
+   - c) pour déclarer un tableau
+
+<details>
+<summary>Réponses</summary>
+
+1. **a** : sans `break`, PHP continue dans le cas suivant.
+2. **c** : c'est l'équivalent du `else`.
+3. **a** : la condition est vraie, donc la première valeur est choisie.
+4. **b** : il évite d'écrire plusieurs fois la même variable dans des `elseif`.
+
+</details>
