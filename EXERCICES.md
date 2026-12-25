@@ -566,3 +566,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : compare avec `=== false`, car 0 est un entier valide.
 
 </details>
+
+## 15 - Erreurs et exceptions (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/15-exceptions/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : fais disparaître l'erreur, puis provoque une exception sans `try`.
+3. ÉTAPE 3 : complète `retirer` et `essayerRetrait`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quel mot-clé déclenche une exception ?
+   - a) catch
+   - b) throw
+   - c) try
+2. Que se passe-t-il dans le `try` après une exception ?
+   - a) le reste du bloc est ignoré
+   - b) le bloc recommence
+   - c) rien ne change
+3. Que renvoie `$e->getMessage()` ?
+   - a) le numéro de ligne
+   - b) le nom du fichier
+   - c) le texte donné à l'exception
+4. Faut-il afficher les erreurs PHP sur un site en ligne ?
+   - a) oui, pour aider les visiteurs
+   - b) non, on les écrit dans un journal
+   - c) seulement la nuit
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : `throw` lance, `catch` attrape.
+2. **a** : PHP passe directement au `catch`.
+3. **c** : c'est le texte écrit dans `new Exception('...')`.
+4. **b** : elles peuvent dévoiler des chemins et des failles. En développement, on les affiche.
+
+</details>
