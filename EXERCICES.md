@@ -772,3 +772,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : on rappelle `setcookie` avec le même nom et une date passée.
 
 </details>
+
+## 20 - Lire une base de données (20 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/20-bdd-lire/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : filtre et trie la liste des albums.
+3. ÉTAPE 3 : complète les trois fonctions avec `query` et `fetch`.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. À quoi sert PDO ?
+   - a) à dessiner une page
+   - b) à dialoguer avec une base de données
+   - c) à lire un fichier texte
+2. Que renvoie `fetch()` quand il n'y a plus de ligne ?
+   - a) false
+   - b) 0
+   - c) une ligne vide
+3. Que fait `ORDER BY annee DESC` ?
+   - a) supprime les années
+   - b) trie du plus ancien au plus récent
+   - c) trie du plus récent au plus ancien
+4. Quel est le rôle de la clé primaire ?
+   - a) protéger la base
+   - b) identifier chaque ligne de façon unique
+   - c) trier les colonnes
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : PDO fonctionne avec plusieurs bases : MySQL, SQLite, PostgreSQL.
+2. **a** : c'est ce qui arrête la boucle `while`.
+3. **c** : `DESC` trie dans l'ordre décroissant.
+4. **b** : c'est souvent un champ `id` en auto-incrémentation.
+
+</details>
