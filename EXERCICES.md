@@ -728,3 +728,47 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **a** : sans `exit`, le reste de la page continue de s'exécuter.
 
 </details>
+
+## 19 - Cookies (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/19-cookies/`, recharge la page et trouve le cookie `visites` dans les outils du navigateur (F12, onglet Application ou Stockage).
+2. ÉTAPE 2 : change la durée du cookie à 10 secondes, attends, puis recharge.
+3. ÉTAPE 3 : complète le choix du thème, sa lecture et sa suppression.
+
+**Critère de réussite** : les quatre actions donnent le bon résultat.
+
+1. Sans cookie, la page affiche `Thème : clair`.
+2. Choisir « sombre » affiche `Thème : sombre`, même après avoir fermé puis rouvert l'onglet.
+3. Modifier le cookie à la main avec une autre valeur affiche `Thème : clair`.
+4. Le bouton « Oublier » supprime le cookie et affiche `Thème : clair`.
+
+**Questions de cours**
+
+1. Où est stocké un cookie ?
+   - a) sur le serveur
+   - b) dans le navigateur
+   - c) dans la base de données
+2. Quand appeler `setcookie` ?
+   - a) avant tout affichage
+   - b) après le HTML
+   - c) n'importe quand
+3. Quand `$_COOKIE` contient-il un nouveau cookie ?
+   - a) tout de suite
+   - b) jamais
+   - c) à la requête suivante
+4. Comment supprimer un cookie ?
+   - a) avec delete
+   - b) avec une date d'expiration passée
+   - c) en fermant la page
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : le visiteur peut donc le lire, le modifier ou le supprimer.
+2. **a** : le cookie part dans les en-têtes HTTP, avant le contenu.
+3. **c** : le navigateur reçoit d'abord le cookie, puis le renvoie avec la page suivante.
+4. **b** : on rappelle `setcookie` avec le même nom et une date passée.
+
+</details>
