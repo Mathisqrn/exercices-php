@@ -358,3 +358,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : l'argument devient facultatif.
 
 </details>
+
+## 10 - Portée des variables (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/10-portee/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : observe une variable locale, `static` et `global`.
+3. ÉTAPE 3 : répare `remise`, qui affiche un avertissement au départ, puis complète les deux autres fonctions.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Une variable créée dans une fonction est visible...
+   - a) partout
+   - b) sur toutes les pages
+   - c) seulement dans cette fonction
+2. Quelle est la façon la plus claire de donner une valeur à une fonction ?
+   - a) un paramètre
+   - b) global
+   - c) un cookie
+3. Que fait `static` ?
+   - a) rend la variable constante
+   - b) garde sa valeur entre deux appels
+   - c) la partage avec toute la page
+4. Que vaut une variable globale lue dans une fonction, sans `global` ?
+   - a) sa valeur globale
+   - b) elle est non définie
+   - c) 0
+
+<details>
+<summary>Réponses</summary>
+
+1. **c** : c'est une variable locale.
+2. **a** : `global` marche, mais on ne voit plus de quoi la fonction dépend.
+3. **b** : la variable reste locale, mais elle n'est pas remise à zéro.
+4. **b** : PHP affiche un avertissement `Undefined variable`.
+
+</details>
