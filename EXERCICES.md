@@ -85,3 +85,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **c** : PHP utilise la notation anglaise, avec un point.
 
 </details>
+
+## 03 - Conditions if, elseif, else (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/03-conditions/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : passe dans chaque branche, puis échange `&&` et `||`.
+3. ÉTAPE 3 : écris les trois conditions, puis change les valeurs pour tester les autres cas.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Que vaut `true && false` ?
+   - a) true
+   - b) false
+   - c) null
+2. Que vaut `true || false` ?
+   - a) true
+   - b) false
+   - c) une erreur
+3. Combien de blocs s'exécutent dans un if, elseif, else ?
+   - a) tous ceux qui sont vrais
+   - b) un seul
+   - c) toujours deux
+4. Que fait `if ($a = 5)` ?
+   - a) compare $a à 5
+   - b) provoque toujours une erreur
+   - c) donne la valeur 5 à $a
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : avec `&&`, toutes les conditions doivent être vraies.
+2. **a** : avec `||`, une seule condition vraie suffit.
+3. **b** : PHP s'arrête à la première condition vraie. Le `else` prend tous les autres cas.
+4. **c** : un seul `=` affecte une valeur. Pour comparer, il faut `==` ou `===`.
+
+</details>
