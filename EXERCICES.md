@@ -202,3 +202,42 @@ Chaque section donne la consigne, le critère de réussite et quatre questions d
 4. **b** : `$i` prend les valeurs 0, 1, 2 et 3.
 
 </details>
+
+## 06 - Tableaux numérotés (15 min)
+
+**Consigne**
+
+1. Ouvre `http://localhost:8000/06-tableaux/` et lis le code de l'ÉTAPE 1 en regardant ce qui s'affiche.
+2. ÉTAPE 2 : ajoute et remplace des villes, puis lis une case qui n'existe pas.
+3. ÉTAPE 3 : affiche les notes, la moyenne et la dernière valeur.
+
+**Critère de réussite** : la page affiche, dans l'ordre, chaque valeur indiquée après `attendu`.
+
+**Questions de cours**
+
+1. Quel est l'indice de la première case ?
+   - a) 1
+   - b) 0
+   - c) -1
+2. Que renvoie `count([4, 5, 6])` ?
+   - a) 3
+   - b) 2
+   - c) 15
+3. Que fait `$t[] = 'x';` ?
+   - a) vide le tableau
+   - b) remplace la première case
+   - c) ajoute à la fin
+4. Quel est l'indice de la dernière case de `$t` numéroté depuis 0 ?
+   - a) count($t)
+   - b) count($t) - 1
+   - c) count($t) + 1
+
+<details>
+<summary>Réponses</summary>
+
+1. **b** : la numérotation commence à 0, comme en JavaScript.
+2. **a** : `count` donne le nombre d'éléments.
+3. **c** : PHP choisit le prochain numéro libre.
+4. **b** : avec 4 cases, les indices vont de 0 à 3.
+
+</details>
