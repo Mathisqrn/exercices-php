@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+._*
+.claude/settings.local.json
+
+# Fichiers créés par les exercices 16 et 17
+16-fichiers/notes.txt
+17-json/copie.json
