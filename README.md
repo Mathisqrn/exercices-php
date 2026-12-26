@@ -49,8 +49,8 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | N°  | Notion                             | Statut  |
 | --- | ---------------------------------- | ------- |
 | 01  | Afficher et utiliser des variables | Fait    |
-| 02  | Types et conversions               | À faire |
-| 03  | Conditions if, elseif, else        | À faire |
+| 02  | Types et conversions               | Fait    |
+| 03  | Conditions if, elseif, else        | Fait    |
 | 04  | Switch et condition ternaire       | À faire |
 | 05  | Boucles for et while               | À faire |
 | 06  | Tableaux numérotés                 | À faire |

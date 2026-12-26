@@ -50,8 +50,24 @@ Pièges :
 Mon modèle :
 
 ```php
+$age = 20;
+$carte = false;
 
+if ($age < 12) {
+  echo "Tarif enfant\n";
+} elseif ($age < 26 && $carte) {
+  echo "Tarif réduit\n";
+} else {
+  echo "Plein tarif\n";
+}
 ```
+
+Pièges :
+
+- `&&` : les deux conditions doivent être vraies. `||` : une seule suffit.
+- `=` donne une valeur, `==` et `===` comparent.
+- « 50 ou plus » s'écrit `>= 50`, pas `> 50`.
+- Un seul bloc s'exécute : le premier dont la condition est vraie.
 
 Pièges :
 
