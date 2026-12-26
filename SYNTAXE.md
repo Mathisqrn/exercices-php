@@ -28,8 +28,20 @@ Pièges :
 Mon modèle :
 
 ```php
+$note = '12';
 
+var_dump($note);         // string(2) "12"
+var_dump((int) $note);   // int(12)
+var_dump(12 % 5);        // int(2), le reste
+var_dump($note == 12);   // bool(true)
+var_dump($note === 12);  // bool(false)
 ```
+
+Pièges :
+
+- `==` peut convertir avant de comparer, `===` compare la valeur et le type.
+- `/` divise, `%` donne le reste.
+- Un décimal s'écrit avec un point : `3.14`.
 
 Pièges :
 
