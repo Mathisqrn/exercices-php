@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <title>04 - Switch et condition ternaire</title>
 </head>
+
 <body>
-<h1>04 - Switch et condition ternaire</h1>
-<pre>
+  <h1>04 - Switch et condition ternaire</h1>
+  <pre>
 <?php
 // ============================================================
 // ÉTAPE 1 : un exemple qui marche déjà. Lance-le et lis la page.
 // ============================================================
-$feu = 'orange';
+$feu = 'bleu';
 
 switch ($feu) {
   case 'vert':
@@ -24,7 +26,7 @@ switch ($feu) {
     echo "Stop.\n";
 }
 
-$age = 20;
+$age = 17;
 $statut = ($age >= 18) ? 'majeur' : 'mineur';
 echo "Statut : $statut\n";
 
@@ -46,10 +48,26 @@ $stock = 0;
 // À toi 1 : avec un switch sur $jour, affiche
 // « Week-end » pour samedi et dimanche, « Reprise » pour lundi, « Semaine » sinon
 // attendu : Week-end
+switch ($jour) {
+  case 'lundi':
+    echo "Reprise\n";
+    break;
+  case 'samedi':
+    echo "Week-end\n";
+    break;
+  case 'dimanche':
+    echo "Week-end\n";
+    break;
+  default:
+    echo "Semaine\n";
+}
 
 // À toi 2 : avec une condition ternaire, affiche « Rupture » si $stock vaut 0, « En stock » sinon
 // attendu : Rupture
+$statut = ($stock == 0) ? 'Rupture' : 'En stock';
+echo $statut;
 ?>
 </pre>
 </body>
+
 </html>

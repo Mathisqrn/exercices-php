@@ -76,10 +76,27 @@ Pièges :
 Mon modèle :
 
 ```php
+$taille = 'M';
 
+switch ($taille) {
+  case 'S':
+    echo "Petit\n";
+    break;
+  case 'M':
+    echo "Moyen\n";
+    break;
+  default:
+    echo "Autre taille\n";
+}
+
+// Ternaire : condition ? valeur si vrai : valeur si faux
+$acces = ($age >= 18) ? 'autorisé' : 'refusé';
 ```
 
 Pièges :
+
+- Sans `break`, PHP continue dans le cas suivant.
+- `'Samedi'` et `'samedi'` sont deux textes différents.
 
 ## Fonctions et portée
 

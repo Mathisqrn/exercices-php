@@ -51,7 +51,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 01  | Afficher et utiliser des variables | Fait    |
 | 02  | Types et conversions               | Fait    |
 | 03  | Conditions if, elseif, else        | Fait    |
-| 04  | Switch et condition ternaire       | À faire |
+| 04  | Switch et condition ternaire       | Fait    |
 | 05  | Boucles for et while               | À faire |
 | 06  | Tableaux numérotés                 | À faire |
 | 07  | Tableaux associatifs et foreach    | À faire |

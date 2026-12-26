@@ -81,7 +81,7 @@ if ($age >= 18 || $accompagne) {
 if ($membre && $panier >= 50) {
   echo "Livraison offerte\n";
 } else {
-  echo "LIvraison payante\n";
+  echo "Livraison payante\n";
 }
 ?>
 </pre>
