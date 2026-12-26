@@ -20,13 +20,13 @@ Ce repo a deux buts :
 
 ## Compétences par bloc
 
-| Bloc | Exercices | Thème | Compétences visées |
-| ---- | --------- | ----- | ------------------ |
-| 1 | 01 à 05 | Bases du langage | affichage, variables, types, conditions, boucles |
-| 2 | 06 à 11 | Tableaux et fonctions | tableaux, foreach, fonctions, portée, inclusion de fichiers |
-| 3 | 12 à 15 | Données et erreurs | GET, POST, protection des données, exceptions |
-| 4 | 16 à 19 | Garder des données | fichiers, JSON, sessions, cookies |
-| 5 | 20 à 23 | Base de données | PDO, requêtes préparées, ajout, modification, suppression, fonctions SQL |
+| Bloc | Exercices | Thème                 | Compétences visées                                                       |
+| ---- | --------- | --------------------- | ------------------------------------------------------------------------ |
+| 1    | 01 à 05   | Bases du langage      | affichage, variables, types, conditions, boucles                         |
+| 2    | 06 à 11   | Tableaux et fonctions | tableaux, foreach, fonctions, portée, inclusion de fichiers              |
+| 3    | 12 à 15   | Données et erreurs    | GET, POST, protection des données, exceptions                            |
+| 4    | 16 à 19   | Garder des données    | fichiers, JSON, sessions, cookies                                        |
+| 5    | 20 à 23   | Base de données       | PDO, requêtes préparées, ajout, modification, suppression, fonctions SQL |
 
 ## Lancer un exercice
 
@@ -46,28 +46,28 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 
 ## Suivi
 
-| N° | Notion | Statut |
-| -- | ------ | ------ |
-| 01 | Afficher et utiliser des variables | À faire |
-| 02 | Types et conversions | À faire |
-| 03 | Conditions if, elseif, else | À faire |
-| 04 | Switch et condition ternaire | À faire |
-| 05 | Boucles for et while | À faire |
-| 06 | Tableaux numérotés | À faire |
-| 07 | Tableaux associatifs et foreach | À faire |
-| 08 | Chercher dans un tableau | À faire |
-| 09 | Fonctions, paramètres et return | À faire |
-| 10 | Portée des variables | À faire |
-| 11 | Inclure des morceaux de page | À faire |
-| 12 | Transmettre par l'URL avec GET | À faire |
-| 13 | Formulaire avec POST | À faire |
-| 14 | Protéger les données reçues | À faire |
-| 15 | Erreurs et exceptions | À faire |
-| 16 | Lire et écrire dans un fichier | À faire |
-| 17 | Lire et écrire du JSON | À faire |
-| 18 | Sessions et espace membre | À faire |
-| 19 | Cookies | À faire |
-| 20 | Lire une base de données | À faire |
-| 21 | Requêtes préparées | À faire |
-| 22 | Ajouter, modifier, supprimer | À faire |
-| 23 | Fonctions SQL | À faire |
+| N°  | Notion                             | Statut  |
+| --- | ---------------------------------- | ------- |
+| 01  | Afficher et utiliser des variables | Fait    |
+| 02  | Types et conversions               | À faire |
+| 03  | Conditions if, elseif, else        | À faire |
+| 04  | Switch et condition ternaire       | À faire |
+| 05  | Boucles for et while               | À faire |
+| 06  | Tableaux numérotés                 | À faire |
+| 07  | Tableaux associatifs et foreach    | À faire |
+| 08  | Chercher dans un tableau           | À faire |
+| 09  | Fonctions, paramètres et return    | À faire |
+| 10  | Portée des variables               | À faire |
+| 11  | Inclure des morceaux de page       | À faire |
+| 12  | Transmettre par l'URL avec GET     | À faire |
+| 13  | Formulaire avec POST               | À faire |
+| 14  | Protéger les données reçues        | À faire |
+| 15  | Erreurs et exceptions              | À faire |
+| 16  | Lire et écrire dans un fichier     | À faire |
+| 17  | Lire et écrire du JSON             | À faire |
+| 18  | Sessions et espace membre          | À faire |
+| 19  | Cookies                            | À faire |
+| 20  | Lire une base de données           | À faire |
+| 21  | Requêtes préparées                 | À faire |
+| 22  | Ajouter, modifier, supprimer       | À faire |
+| 23  | Fonctions SQL                      | À faire |

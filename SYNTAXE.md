@@ -7,10 +7,21 @@ Cette fiche est à remplir au fil des exercices, avec mes propres exemples : une
 Mon modèle :
 
 ```php
+$prenom = 'Mathis';
+$age = 21;
 
+// Concaténation : le point colle les morceaux
+echo 'Bonjour ' . $prenom . "\n";
+
+// Interpolation : la variable est dans des guillemets doubles
+echo "J'ai $age ans\n";
 ```
 
 Pièges :
+
+- `"$prenom"` affiche la valeur, `'$prenom'` affiche le texte `$prenom`.
+- Le point n'ajoute pas d'espace : il faut l'écrire dans le texte, comme dans `'Bonjour '`.
+- `"\n"` va à la ligne seulement entre guillemets doubles.
 
 ## Types et conversions
 
