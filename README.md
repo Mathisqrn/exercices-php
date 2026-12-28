@@ -53,7 +53,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 03  | Conditions if, elseif, else        | Fait    |
 | 04  | Switch et condition ternaire       | Fait    |
 | 05  | Boucles for et while               | Fait    |
-| 06  | Tableaux numérotés                 | À faire |
+| 06  | Tableaux numérotés                 | Fait    |
 | 07  | Tableaux associatifs et foreach    | À faire |
 | 08  | Chercher dans un tableau           | À faire |
 | 09  | Fonctions, paramètres et return    | À faire |

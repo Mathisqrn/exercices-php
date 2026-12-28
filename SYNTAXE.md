@@ -108,10 +108,25 @@ Pièges :
 Mon modèle :
 
 ```php
+$prix = [5, 12, 7];
+$prix[] = 20;                         // ajoute à la fin
 
+echo $prix[0] . "\n";                 // 5, la première case
+echo count($prix) . "\n";             // 4, le nombre de cases
+echo $prix[count($prix) - 1] . "\n";  // 20, la dernière case
+echo array_sum($prix) . "\n";         // 44, la somme
+
+for ($i = 0; $i < count($prix); $i++) {
+  echo $i . ' : ' . $prix[$i] . "\n";
+}
 ```
 
 Pièges :
+
+- La première case est à l'indice 0, la dernière à `count($t) - 1`.
+- Dans la boucle, c'est `$i < count($t)`, pas `<=`, sinon `Undefined array key`.
+- `count` donne le nombre de cases, `array_sum` leur somme.
+- `array_last()` n'existe que depuis PHP 8.5.
 
 ## Fonctions et portée
 
