@@ -108,6 +108,7 @@ Pièges :
 Mon modèle :
 
 ```php
+// Tableau numéroté
 $prix = [5, 12, 7];
 $prix[] = 20;                         // ajoute à la fin
 
@@ -119,14 +120,34 @@ echo array_sum($prix) . "\n";         // 44, la somme
 for ($i = 0; $i < count($prix); $i++) {
   echo $i . ' : ' . $prix[$i] . "\n";
 }
+
+// Tableau associatif : clé => valeur
+$film = ['titre' => 'Azur', 'duree' => 95];
+echo $film['titre'] . "\n";           // Azur
+
+foreach ($film as $cle => $valeur) {
+  echo $cle . ' : ' . $valeur . "\n";
+}
+
+// Liste de fiches : $joueur contient une fiche entière
+$joueurs = [
+  ['nom' => 'Lou', 'points' => 12],
+  ['nom' => 'Max', 'points' => 7],
+];
+
+foreach ($joueurs as $joueur) {
+  echo $joueur['nom'] . ' : ' . $joueur['points'] . "\n";
+}
 ```
 
 Pièges :
 
 - La première case est à l'indice 0, la dernière à `count($t) - 1`.
-- Dans la boucle, c'est `$i < count($t)`, pas `<=`, sinon `Undefined array key`.
+- Dans la boucle `for`, c'est `$i < count($t)`, pas `<=`, sinon `Undefined array key`.
 - `count` donne le nombre de cases, `array_sum` leur somme.
 - `array_last()` n'existe que depuis PHP 8.5.
+- `=>` relie une clé à sa valeur, `->` sert aux objets.
+- Dans une liste de fiches, il faut choisir une clé : `$joueur['nom']`.
 
 ## Fonctions et portée
 
