@@ -138,6 +138,13 @@ $joueurs = [
 foreach ($joueurs as $joueur) {
   echo $joueur['nom'] . ' : ' . $joueur['points'] . "\n";
 }
+
+// Chercher : ce qu'on cherche d'abord, le tableau ensuite
+$notes = ['Léa' => 14, 'Sam' => 9];
+var_dump(array_key_exists('Léa', $notes));  // bool(true), la clé existe
+var_dump(in_array(9, $notes));              // bool(true), la valeur existe
+var_dump(array_search(9, $notes));          // string(3) "Sam", la clé trouvée
+var_dump(isset($notes['Zoé']));             // bool(false)
 ```
 
 Pièges :
@@ -148,6 +155,8 @@ Pièges :
 - `array_last()` n'existe que depuis PHP 8.5.
 - `=>` relie une clé à sa valeur, `->` sert aux objets.
 - Dans une liste de fiches, il faut choisir une clé : `$joueur['nom']`.
+- `array_search` renvoie la clé ou `false` : comparer avec `=== false`, car la clé peut valoir 0.
+- `isset` répond `false` si la case vaut `null`, `array_key_exists` répond `true`.
 
 ## Fonctions et portée
 

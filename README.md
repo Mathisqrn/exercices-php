@@ -55,7 +55,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 05  | Boucles for et while               | Fait    |
 | 06  | Tableaux numérotés                 | Fait    |
 | 07  | Tableaux associatifs et foreach    | Fait    |
-| 08  | Chercher dans un tableau           | À faire |
+| 08  | Chercher dans un tableau           | Fait    |
 | 09  | Fonctions, paramètres et return    | À faire |
 | 10  | Portée des variables               | À faire |
 | 11  | Inclure des morceaux de page       | À faire |
