@@ -163,10 +163,32 @@ Pièges :
 Mon modèle :
 
 ```php
+// Paramètres typés, valeur par défaut, type de retour
+function aire(float $largeur, float $hauteur = 1): float
+{
+  return $largeur * $hauteur;
+}
 
+var_dump(aire(4, 2.5));  // float(10)
+var_dump(aire(4));       // float(4), hauteur vaut 1
+
+// Une comparaison vaut déjà true ou false
+function estPair(int $n): bool
+{
+  return $n % 2 === 0;
+}
+
+// Fonctions de texte
+echo strlen('PHP') . "\n";            // 3
+echo substr('Bonjour', 0, 3) . "\n";  // Bon
 ```
 
 Pièges :
+
+- `return` renvoie une valeur et arrête la fonction, `echo` affiche seulement.
+- Sans `return`, la fonction renvoie `null`. Avec un type de retour comme `: string`, c'est une erreur fatale.
+- Une fonction jamais appelée ne s'exécute pas.
+- `.` colle deux textes, `'.'` affiche un point.
 
 ## Inclusion de fichiers
 

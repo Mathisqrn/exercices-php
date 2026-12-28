@@ -56,7 +56,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 06  | Tableaux numérotés                 | Fait    |
 | 07  | Tableaux associatifs et foreach    | Fait    |
 | 08  | Chercher dans un tableau           | Fait    |
-| 09  | Fonctions, paramètres et return    | À faire |
+| 09  | Fonctions, paramètres et return    | Fait    |
 | 10  | Portée des variables               | À faire |
 | 11  | Inclure des morceaux de page       | À faire |
 | 12  | Transmettre par l'URL avec GET     | À faire |
