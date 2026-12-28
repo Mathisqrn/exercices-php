@@ -43,8 +43,6 @@ Pièges :
 - `/` divise, `%` donne le reste.
 - Un décimal s'écrit avec un point : `3.14`.
 
-Pièges :
-
 ## Conditions et boucles
 
 Mon modèle :
@@ -60,22 +58,7 @@ if ($age < 12) {
 } else {
   echo "Plein tarif\n";
 }
-```
 
-Pièges :
-
-- `&&` : les deux conditions doivent être vraies. `||` : une seule suffit.
-- `=` donne une valeur, `==` et `===` comparent.
-- « 50 ou plus » s'écrit `>= 50`, pas `> 50`.
-- Un seul bloc s'exécute : le premier dont la condition est vraie.
-
-Pièges :
-
-## Tableaux et foreach
-
-Mon modèle :
-
-```php
 $taille = 'M';
 
 switch ($taille) {
@@ -91,12 +74,44 @@ switch ($taille) {
 
 // Ternaire : condition ? valeur si vrai : valeur si faux
 $acces = ($age >= 18) ? 'autorisé' : 'refusé';
+
+// for : on connaît le nombre de tours
+$total = 0;
+for ($i = 1; $i <= 4; $i++) {
+  $total = $total + $i;
+}
+echo 'Total : ' . $total . "\n";   // Total : 10
+
+// while : on continue tant que la condition est vraie
+$vies = 2;
+while ($vies > 0) {
+  echo 'Vies : ' . $vies . "\n";
+  $vies--;
+}
 ```
 
 Pièges :
 
+- `&&` : les deux conditions doivent être vraies. `||` : une seule suffit.
+- `=` donne une valeur, `==` et `===` comparent.
+- « 50 ou plus » s'écrit `>= 50`, pas `> 50`.
+- Un seul bloc s'exécute : le premier dont la condition est vraie.
 - Sans `break`, PHP continue dans le cas suivant.
 - `'Samedi'` et `'samedi'` sont deux textes différents.
+- Un total se met à 0 avant la boucle, jamais dedans.
+- Dans un `while`, il faut modifier la variable testée, sinon la boucle est infinie.
+- De `$i = 0` à `$i < 4`, il y a 4 tours : 0, 1, 2, 3.
+- `do...while` s'exécute au moins une fois.
+
+## Tableaux et foreach
+
+Mon modèle :
+
+```php
+
+```
+
+Pièges :
 
 ## Fonctions et portée
 
