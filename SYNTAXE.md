@@ -219,10 +219,22 @@ Pièges :
 Mon modèle :
 
 ```php
+// Morceau d'affichage : peut être inclus plusieurs fois
+include 'morceaux/entete.php';
 
+// Fichier de fonctions : une seule fois
+require_once 'morceaux/outils.php';
+
+// Nombre, décimales, signe décimal, séparateur des milliers
+echo number_format(2500.5, 2, ',', ' ') . " €\n";  // 2 500,50 €
 ```
 
 Pièges :
+
+- Fichier absent : `include` affiche un avertissement et continue, `require` arrête la page.
+- Un fichier de fonctions inclus deux fois provoque une erreur : utiliser `require_once`.
+- Un fichier inclus voit les variables de la page, une fonction ne les voit pas.
+- Sans le quatrième argument, `number_format` sépare les milliers avec une virgule.
 
 ## GET et POST
 
