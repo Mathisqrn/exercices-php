@@ -57,7 +57,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 07  | Tableaux associatifs et foreach    | Fait    |
 | 08  | Chercher dans un tableau           | Fait    |
 | 09  | Fonctions, paramètres et return    | Fait    |
-| 10  | Portée des variables               | À faire |
+| 10  | Portée des variables               | Fait    |
 | 11  | Inclure des morceaux de page       | À faire |
 | 12  | Transmettre par l'URL avec GET     | À faire |
 | 13  | Formulaire avec POST               | À faire |

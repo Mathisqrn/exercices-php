@@ -181,6 +181,26 @@ function estPair(int $n): bool
 // Fonctions de texte
 echo strlen('PHP') . "\n";            // 3
 echo substr('Bonjour', 0, 3) . "\n";  // Bon
+
+// Portée : on donne la variable de la page en paramètre
+$quantite = 3;
+
+function total(float $prix, int $quantite): float
+{
+  return $prix * $quantite;
+}
+
+echo total(5, $quantite) . "\n";      // 15
+
+// static : la valeur est gardée entre deux appels
+function visite(): int
+{
+  static $n = 0;
+  $n++;
+  return $n;
+}
+
+echo visite() . visite() . "\n";      // 12
 ```
 
 Pièges :
@@ -189,6 +209,10 @@ Pièges :
 - Sans `return`, la fonction renvoie `null`. Avec un type de retour comme `: string`, c'est une erreur fatale.
 - Une fonction jamais appelée ne s'exécute pas.
 - `.` colle deux textes, `'.'` affiche un point.
+- Une fonction ne voit pas les variables de la page, et la page ne voit pas les siennes.
+- Dans l'appel, écrire la variable (`$quantite`), pas sa valeur à la main (`3`).
+- `global` donne accès à une variable de la page, mais un paramètre est plus clair.
+- Un tableau donné à une fonction est copié : l'original ne change pas.
 
 ## Inclusion de fichiers
 
