@@ -61,7 +61,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 11  | Inclure des morceaux de page       | Fait    |
 | 12  | Transmettre par l'URL avec GET     | Fait    |
 | 13  | Formulaire avec POST               | Fait    |
-| 14  | Protéger les données reçues        | À faire |
+| 14  | Protéger les données reçues        | Fait    |
 | 15  | Erreurs et exceptions              | À faire |
 | 16  | Lire et écrire dans un fichier     | À faire |
 | 17  | Lire et écrire du JSON             | À faire |

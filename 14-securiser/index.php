@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <title>14 - Protéger les données reçues</title>
 </head>
+
 <body>
-<h1>14 - Protéger les données reçues</h1>
-<pre>
+  <h1>14 - Protéger les données reçues</h1>
+  <pre>
 <?php
 // ============================================================
 // ÉTAPE 1 : un exemple qui marche déjà. Lance-le et lis la page.
 // ============================================================
-$message = '<b>Salut</b>';
+$message = '<h1>Salut</h1>';
 
 echo $message . "\n";
 echo htmlspecialchars($message) . "\n";
@@ -35,16 +37,31 @@ function proteger(string $texte)
 {
   // À toi : retourne le texte sans espaces autour, avec les balises HTML neutralisées
   // (indice : trim puis htmlspecialchars)
+  $texteProteger = trim($texte);
+  $texteProteger = htmlspecialchars($texteProteger);
+
+  return $texteProteger;
 }
 
 function lireAge(string $saisie)
 {
   // À toi : retourne l'âge en entier s'il est entre 0 et 120, false sinon
+  if ($saisie >= 0 && $saisie <= 120) {
+    return filter_var($saisie, FILTER_VALIDATE_INT);
+  } else {
+    return false;
+  }
 }
 
 function choisirTri(string $tri)
 {
   // À toi : retourne $tri s'il vaut « nom » ou « prix », et « nom » dans tous les autres cas
+  if ($tri === 'nom' || $tri === 'prix') {
+    return $tri;
+  } else {
+    $tri = 'nom';
+    return $tri;
+  }
 }
 
 // La fonction compte les caractères : regarde aussi le code source de la page.
@@ -57,4 +74,5 @@ var_dump(choisirTri('mot_de_passe')); // attendu : string(3) "nom"
 ?>
 </pre>
 </body>
+
 </html>

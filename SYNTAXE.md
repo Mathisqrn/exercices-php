@@ -307,10 +307,32 @@ Pièges :
 Mon modèle :
 
 ```php
+// Texte affiché : enlever les espaces, puis neutraliser le HTML
+$avis = '  <i>Super</i> ';
+echo htmlspecialchars(trim($avis)) . "\n";  // &lt;i&gt;Super&lt;/i&gt; dans le code source
 
+// Nombre entier : la valeur convertie, ou false
+$quantite = filter_var('3', FILTER_VALIDATE_INT);  // int(3)
+
+if ($quantite === false || $quantite < 0 || $quantite > 10) {
+  echo "Quantité refusée\n";
+} else {
+  echo "Quantité : $quantite\n";
+}
+
+// Liste blanche : accepter seulement les valeurs prévues
+$couleur = $_GET['couleur'] ?? 'bleu';
+if ($couleur !== 'bleu' && $couleur !== 'vert') {
+  $couleur = 'bleu';
+}
 ```
 
 Pièges :
+
+- XSS : du code injecté dans une page, puis exécuté par le navigateur.
+- `htmlspecialchars` s'utilise au moment d'afficher, pour toute donnée venue de l'extérieur, base de données comprise.
+- `filter_var` renvoie `false` si la valeur est refusée : comparer avec `=== false`, car 0 est un entier valide.
+- « Entre 0 et 10 » inclut les limites : `>=` et `<=`.
 
 ## Exceptions
 
