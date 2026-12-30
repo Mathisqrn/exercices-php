@@ -59,7 +59,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 09  | Fonctions, paramètres et return    | Fait    |
 | 10  | Portée des variables               | Fait    |
 | 11  | Inclure des morceaux de page       | Fait    |
-| 12  | Transmettre par l'URL avec GET     | À faire |
+| 12  | Transmettre par l'URL avec GET     | Fait    |
 | 13  | Formulaire avec POST               | À faire |
 | 14  | Protéger les données reçues        | À faire |
 | 15  | Erreurs et exceptions              | À faire |

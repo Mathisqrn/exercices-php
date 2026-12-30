@@ -241,8 +241,28 @@ Pièges :
 Mon modèle :
 
 ```php
+// Adresse : recherche.php?mot=velo&page=2
 
+// Texte, avec une valeur de secours si le paramètre manque
+$mot = $_GET['mot'] ?? 'rien';
+
+// Nombre : convertir d'abord, vérifier ensuite
+$page = (int) ($_GET['page'] ?? 1);
+if ($page < 1) {
+  $page = 1;
+}
+
+echo htmlspecialchars($mot) . ', page ' . $page;
 ```
+
+Pièges :
+
+- `?` commence les paramètres, `&` les sépare, `=` relie le nom à la valeur.
+- Tout ce qui vient de l'URL est du texte : convertir avec `(int)`.
+- `(int) 'abc'` donne 0.
+- `??` agit seulement si le paramètre est absent ou `null`, pas s'il est incorrect.
+- `isset` répond `true` ou `false`, il ne donne pas la valeur.
+- Le visiteur peut modifier l'URL : toujours vérifier.
 
 Pièges :
 
