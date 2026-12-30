@@ -238,7 +238,7 @@ Pièges :
 
 ## GET et POST
 
-Mon modèle :
+Mon modèle avec GET :
 
 ```php
 // Adresse : recherche.php?mot=velo&page=2
@@ -255,16 +255,52 @@ if ($page < 1) {
 echo htmlspecialchars($mot) . ', page ' . $page;
 ```
 
+Mon modèle avec POST :
+
+```html
+<form method="post" action="contact.php">
+  <label>Sujet : <input type="text" name="sujet" /></label>
+  <label>E-mail : <input type="text" name="email" /></label>
+  <button type="submit">Envoyer</button>
+</form>
+```
+
+```php
+$erreurs = [];
+$message = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+  $sujet = $_POST['sujet'] ?? '';
+  $email = $_POST['email'] ?? '';
+
+  if ($sujet === '') {
+    $erreurs[] = 'Le sujet manque';
+  }
+  if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    $erreurs[] = 'E-mail incorrect';
+  }
+
+  if (count($erreurs) === 0) {
+    $message = 'Reçu : ' . $sujet;
+  }
+}
+
+// Plus bas, dans le HTML
+echo htmlspecialchars($message);
+```
+
 Pièges :
 
 - `?` commence les paramètres, `&` les sépare, `=` relie le nom à la valeur.
-- Tout ce qui vient de l'URL est du texte : convertir avec `(int)`.
+- Tout ce qui vient de l'URL ou d'un formulaire est du texte : convertir avec `(int)`.
 - `(int) 'abc'` donne 0.
 - `??` agit seulement si le paramètre est absent ou `null`, pas s'il est incorrect.
 - `isset` répond `true` ou `false`, il ne donne pas la valeur.
-- Le visiteur peut modifier l'URL : toujours vérifier.
-
-Pièges :
+- Sans `name`, un champ n'est pas envoyé.
+- `action` choisit la page qui reçoit, `method` choisit GET ou POST.
+- Ranger le texte dans `$message` et l'afficher dans le HTML, pas d'`echo` avant `<!DOCTYPE html>`.
+- `required` ne suffit pas : toujours vérifier en PHP.
+- Apostrophe entre guillemets simples : `\'`.
 
 ## Protéger les données
 
