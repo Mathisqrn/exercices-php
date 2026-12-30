@@ -339,10 +339,38 @@ Pièges :
 Mon modèle :
 
 ```php
+// Lancer une exception
+function lireNote(int $note): int
+{
+  if ($note < 0 || $note > 20) {
+    throw new Exception('Note impossible');
+  }
+  return $note;
+}
 
+// Attraper l'exception
+function afficherNote(int $note): string
+{
+  try {
+    $resultat = lireNote($note);
+    return 'Note : ' . $resultat;
+  } catch (Exception $e) {
+    return 'Refus : ' . $e->getMessage();
+  }
+}
+
+echo afficherNote(15) . "\n";  // Note : 15
+echo afficherNote(25) . "\n";  // Refus : Note impossible
 ```
 
 Pièges :
+
+- `throw` lance, `try` surveille, `catch` attrape.
+- Après une exception, le reste du `try` est ignoré.
+- Une exception jamais attrapée provoque une erreur fatale.
+- Garder le résultat de la fonction dans une variable, puis le renvoyer avec `return`.
+- La fonction renvoie la donnée seule, le `"\n"` se met dans l'`echo`.
+- Sur un site en ligne, les erreurs vont dans un journal, pas à l'écran.
 
 ## Fichiers et JSON
 
