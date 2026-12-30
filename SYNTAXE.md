@@ -377,10 +377,34 @@ Pièges :
 Mon modèle :
 
 ```php
+// Écrire : 'w' vide le fichier, 'a' ajoute à la fin
+$f = fopen('score.txt', 'w');
+fwrite($f, "10\n");
+fwrite($f, "25\n");
+fclose($f);
 
+// Lire ligne par ligne
+if (file_exists('score.txt')) {
+  $total = 0;
+  $f = fopen('score.txt', 'r');
+  while (($ligne = fgets($f)) !== false) {
+    $total = $total + (int) trim($ligne);
+  }
+  fclose($f);
+  echo $total . "\n";  // 35
+}
+
+// Lire tout le fichier dans une seule chaîne
+$texte = file_get_contents('score.txt');
 ```
 
 Pièges :
+
+- `'r'` lit, `'w'` efface tout dès l'ouverture, `'a'` écrit à la fin.
+- `fgets` lit une ligne, puis renvoie `false` à la fin : comparer avec `!== false`.
+- `fgets` garde le retour à la ligne : l'enlever avec `trim`.
+- `file_get_contents` renvoie une chaîne, pas un tableau.
+- Tester `file_exists` avant de lire, et fermer avec `fclose`.
 
 ## Sessions et cookies
 

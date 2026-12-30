@@ -63,7 +63,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 13  | Formulaire avec POST               | Fait    |
 | 14  | Protéger les données reçues        | Fait    |
 | 15  | Erreurs et exceptions              | Fait    |
-| 16  | Lire et écrire dans un fichier     | À faire |
+| 16  | Lire et écrire dans un fichier     | Fait    |
 | 17  | Lire et écrire du JSON             | À faire |
 | 18  | Sessions et espace membre          | À faire |
 | 19  | Cookies                            | À faire |
