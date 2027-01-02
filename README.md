@@ -65,7 +65,7 @@ Si les erreurs ne s'affichent pas, lancer `php -d display_errors=1 -S localhost:
 | 15  | Erreurs et exceptions              | Fait    |
 | 16  | Lire et écrire dans un fichier     | Fait    |
 | 17  | Lire et écrire du JSON             | fait    |
-| 18  | Sessions et espace membre          | À faire |
+| 18  | Sessions et espace membre          | Fait    |
 | 19  | Cookies                            | À faire |
 | 20  | Lire une base de données           | À faire |
 | 21  | Requêtes préparées                 | À faire |

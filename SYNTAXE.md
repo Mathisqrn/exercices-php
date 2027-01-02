@@ -435,13 +435,47 @@ Pièges :
 
 ## Sessions et cookies
 
-Mon modèle :
+Mon modèle pour les sessions :
 
 ```php
+// En haut de chaque page qui utilise la session, avant tout HTML
+session_start();
 
+// Garder une valeur seulement la première fois
+if (!isset($_SESSION['langue'])) {
+  $_SESSION['langue'] = 'fr';
+}
+
+// Compteur
+$_SESSION['clics'] = ($_SESSION['clics'] ?? 0) + 1;
+```
+
+```php
+// Protéger une page : rediriger, puis arrêter
+session_start();
+if (!isset($_SESSION['client'])) {
+  header('Location: entree.php');
+  exit;
+}
+$client = $_SESSION['client'];
+```
+
+```php
+// Tout effacer
+session_start();
+$_SESSION = [];
+session_destroy();
+header('Location: entree.php');
+exit;
 ```
 
 Pièges :
+
+- `session_start()` et `header` s'appellent avant tout affichage.
+- Toujours `exit` après une redirection, sinon la page privée est quand même envoyée.
+- Les données sont sur le serveur, le navigateur garde seulement l'identifiant dans un cookie.
+- Sans `session_start()`, `$_SESSION` n'est pas disponible.
+- Rediriger seulement si la saisie est bonne : `header` et `exit` vont dans le `if`.
 
 ## PDO et requêtes préparées
 
