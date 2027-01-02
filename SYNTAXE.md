@@ -374,7 +374,7 @@ Pièges :
 
 ## Fichiers et JSON
 
-Mon modèle :
+Mon modèle pour les fichiers :
 
 ```php
 // Écrire : 'w' vide le fichier, 'a' ajoute à la fin
@@ -393,9 +393,32 @@ if (file_exists('score.txt')) {
   fclose($f);
   echo $total . "\n";  // 35
 }
+```
 
-// Lire tout le fichier dans une seule chaîne
-$texte = file_get_contents('score.txt');
+Mon modèle pour le JSON :
+
+```php
+$plats = [
+  ['plat' => 'Soupe', 'prix' => 6],
+  ['plat' => 'Pâtes', 'prix' => 9],
+];
+
+// Enregistrer : tableau vers texte, puis texte vers fichier
+$json = json_encode($plats, JSON_UNESCAPED_UNICODE);
+file_put_contents('menu.json', $json);
+
+// Lire : fichier vers texte, puis texte vers tableau
+$texte = file_get_contents('menu.json');
+$menu = json_decode($texte, true);
+
+// Garder seulement certains éléments
+$petitsPrix = [];
+foreach ($menu as $fiche) {
+  if ($fiche['prix'] < 8) {
+    $petitsPrix[] = $fiche['plat'];
+  }
+}
+echo implode(', ', $petitsPrix);  // Soupe
 ```
 
 Pièges :
@@ -404,7 +427,11 @@ Pièges :
 - `fgets` lit une ligne, puis renvoie `false` à la fin : comparer avec `!== false`.
 - `fgets` garde le retour à la ligne : l'enlever avec `trim`.
 - `file_get_contents` renvoie une chaîne, pas un tableau.
-- Tester `file_exists` avant de lire, et fermer avec `fclose`.
+- `$chemin` est le nom du fichier, pas son contenu.
+- `json_decode($json, true)` donne un tableau, sans `true` c'est un objet (`$fiche->plat`).
+- `json_decode` renvoie `null` si le JSON est invalide.
+- `$t[] = ...` ajoute une case, `return $t;` renvoie le tableau entier.
+- Le JSON utilise toujours des guillemets doubles.
 
 ## Sessions et cookies
 
